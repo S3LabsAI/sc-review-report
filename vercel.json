@@ -5,8 +5,28 @@
   "redirects": [
     {
       "source": "/Supreme-Choice-Platform-Opportunities-Last-60-Days-11-20-26.html",
-      "destination": "/Supreme-Choice-Performance-Deep-Dive-Last-60-Days-11-20-26.html",
-      "permanent": true
+      "destination": "/Supreme-Choice-Performance-Deep-Dive-Last-30-Days-12-2-26.html",
+      "permanent": false
+    },
+    {
+      "source": "/Supreme-Choice-Campaign-Overview-Last-60-Days-11-20-26.html",
+      "destination": "/Supreme-Choice-Campaign-Overview-Last-30-Days-12-2-26.html",
+      "permanent": false
+    },
+    {
+      "source": "/Supreme-Choice-Home-Campaign-Performance-Last-60-Days-11-20-26.html",
+      "destination": "/Supreme-Choice-Home-Campaign-Performance-Last-30-Days-12-2-26.html",
+      "permanent": false
+    },
+    {
+      "source": "/Supreme-Choice-Auto-Campaign-Performance-Last-60-Days-11-20-26.html",
+      "destination": "/Supreme-Choice-Auto-Campaign-Performance-Last-30-Days-12-2-26.html",
+      "permanent": false
+    },
+    {
+      "source": "/Supreme-Choice-Performance-Deep-Dive-Last-60-Days-11-20-26.html",
+      "destination": "/Supreme-Choice-Performance-Deep-Dive-Last-30-Days-12-2-26.html",
+      "permanent": false
     }
   ]
 }
